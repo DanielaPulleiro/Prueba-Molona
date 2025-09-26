@@ -1,0 +1,18 @@
+*{
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+ }
+ header{
+    text-align: center;
+    background: rgb(red, green, blue);
+    padding: 1em;
+ }
+ p{
+    font-weight: bold;
+    padding:1em; 
+    margin: 1em auto;
+    width: 70%;
+ }
+ .textoMolon{
+    color: blueviolet;
+    background: green;
+ }
